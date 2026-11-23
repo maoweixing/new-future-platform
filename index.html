@@ -154,7 +154,16 @@
     .price-table td.amount { color: var(--fg); font-weight: 700; text-align: right; }
     .price-table th.amount-head { text-align: right; }
     .price-table th.amount-head, .price-table td.amount { white-space: nowrap; }
+    .double-underline {
+      text-decoration-line: underline;
+      text-decoration-style: double;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 4px;
+    }
     .price-note { color: var(--fg-dim); font-size: 0.82rem; margin-top: 10px; }
+    .ticket-notice { color: var(--fg-dim); font-size: 0.82rem; margin-top: 10px; }
+    .ticket-notice ul { margin: 8px 0 0 1.2em; }
+    .ticket-notice li { margin-top: 4px; }
 
     /* ---------- Work info ---------- */
     .spec-text { color: var(--fg-dim); line-height: 2; margin-top: 16px; }
@@ -293,21 +302,21 @@
               <td class="amount">¥800</td>
             </tr>
             <tr>
-              <th scope="row">当日券</th>
-              <td class="amount">さいたま：¥1,500</td>
-              <td class="amount">¥1,000</td>
+              <th scope="row" class="double-underline">当日券</th>
+              <td class="amount double-underline">さいたま：¥1,500</td>
+              <td class="amount double-underline">¥1,000</td>
             </tr>
           </tbody>
         </table>
       </div>
-      <p class="price-note">※ 前売券は上記各回の「チケット」ボタンより外部サイトでご購入いただけます。当日券は当日会場にてご購入ください。</p>
-
-      <p class="sched-note">※ 全席自由席です。ご予約は不要です。</p>
-      <p class="sched-note">
-        ※ ネット購入に不慣れの方は、事前に下記の連絡先まで連絡いただければ、当日、会場にて前売り価格でご購入いただけます。<br>
-        TEL：<a href="tel:080-5616-5444">080-5616-5444</a><br>
-        Email：<a href="mailto:truewisdom2023@gmail.com">truewisdom2023@gmail.com</a>
-      </p>
+      <div class="ticket-notice">
+        <p>チケットは予約券と当日券の2種類をご用意しておりましたが、昨今の相次ぐ情報漏洩を踏まえ、購入方法と料金を以下のとおり変更いたします。</p>
+        <ul>
+          <li>オンライン決済は行わず、公演当日に会場で現金にてお支払いいただきます。</li>
+          <li>当日券の料金設定を廃止し、すべてのお客様に予約券と同じ料金を適用いたします。</li>
+          <li>ご来場予定人数を把握するため、事前にフォームへのご入力にご協力いただけますと幸いです。入力は任意ですので、事前のお申し込みがなくてもご購入いただけます。</li>
+        </ul>
+      </div>
     </div>
   </section>
 
