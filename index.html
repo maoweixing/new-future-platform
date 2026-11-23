@@ -154,11 +154,10 @@
     .price-table td.amount { color: var(--fg); font-weight: 700; text-align: right; }
     .price-table th.amount-head { text-align: right; }
     .price-table th.amount-head, .price-table td.amount { white-space: nowrap; }
-    .double-underline {
-      text-decoration-line: underline;
+    .double-strikethrough {
+      text-decoration-line: line-through;
       text-decoration-style: double;
-      text-decoration-thickness: 1px;
-      text-underline-offset: 4px;
+      text-decoration-thickness: 1.5px;
     }
     .price-note { color: var(--fg-dim); font-size: 0.82rem; margin-top: 10px; }
     .ticket-notice { color: var(--fg-dim); font-size: 0.82rem; margin-top: 10px; }
@@ -302,9 +301,9 @@
               <td class="amount">¥800</td>
             </tr>
             <tr>
-              <th scope="row" class="double-underline">当日券</th>
-              <td class="amount double-underline">さいたま：¥1,500</td>
-              <td class="amount double-underline">¥1,000</td>
+              <th scope="row" class="double-strikethrough">当日券</th>
+              <td class="amount double-strikethrough">さいたま：¥1,500</td>
+              <td class="amount double-strikethrough">¥1,000</td>
             </tr>
           </tbody>
         </table>
