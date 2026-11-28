@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ドキュメンタリー映画『UNBROKEN』 ｜ 未来社会フォーラム</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%2314082b'/><text x='32' y='45' font-family='Hiragino Kaku Gothic ProN, Hiragino Sans, Noto Sans JP, sans-serif' font-size='36' font-weight='800' fill='%23b388ff' text-anchor='middle'>未</text></svg>">
+  <meta name="description" content="ドキュメンタリー映画『UNBROKEN』作品紹介。標的にされても、折れなかった芸術家たちの物語。">
+  <meta property="og:title" content="ドキュメンタリー映画『UNBROKEN』 ｜ 未来社会フォーラム">
+  <meta property="og:description" content="標的にされても、折れなかった芸術家たちの物語。">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://mirai-shakai.org/unbroken/key-visual.jpg">
+  <style>
+    :root {
+      --bg: #0d0717;
+      --bg-card: #170e29;
+      --line: #2e2047;
+      --fg: #f3f0f8;
+      --fg-dim: #b1a8c2;
+      --accent: #6a3fc8;
+      --accent-bright: #b388ff;
+      --max: 1000px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+    body {
+      background: var(--bg); color: var(--fg);
+      font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP", "Yu Gothic", Meiryo, system-ui, sans-serif;
+      line-height: 1.8; -webkit-font-smoothing: antialiased;
+    }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; }
+    .wrap { width: 100%; max-width: var(--max); margin: 0 auto; padding: 0 20px; }
+
+    /* ---------- Top bar ---------- */
+    .topbar {
+      position: sticky; top: 0; z-index: 50;
+      background: rgba(13,7,23,0.82); backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+    .topbar-inner { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 60px; }
+    .brand { font-size: 0.82rem; letter-spacing: 0.14em; color: var(--fg-dim); font-weight: 600; text-decoration: none; }
+    .brand strong { color: var(--fg); display: block; letter-spacing: 0.05em; }
+    .back-link { font-size: 0.85rem; color: var(--fg-dim); text-decoration: none; }
+    .back-link:hover { color: var(--fg); }
+
+    /* ---------- Hero ---------- */
+    .hero { position: relative; border-bottom: 1px solid var(--line); background: #2a1260; }
+    .hero-img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: center 35%; }
+    .hero-text {
+      position: absolute; left: 0; right: 0; bottom: 0;
+      padding: 80px 0 36px;
+      background: linear-gradient(180deg, transparent, rgba(13,7,23,0.92));
+    }
+    .eyebrow { display: inline-block; font-size: 0.85rem; letter-spacing: 0.2em; color: var(--accent-bright); font-weight: 700; margin-bottom: 8px; }
+    .hero h1 { font-size: clamp(1.6rem, 5vw, 2.8rem); line-height: 1.3; font-weight: 800; letter-spacing: 0.03em; }
+    .hero .lead { margin-top: 10px; color: var(--fg); font-size: clamp(0.95rem, 2.4vw, 1.1rem); }
+
+    /* ---------- Sections ---------- */
+    section { padding: 56px 0; border-bottom: 1px solid var(--line); }
+    .sec-label { font-size: 0.72rem; letter-spacing: 0.24em; color: var(--accent-bright); font-weight: 700; text-transform: uppercase; margin-bottom: 10px; }
+    h2 { font-size: clamp(1.5rem, 4vw, 2rem); font-weight: 800; letter-spacing: 0.03em; margin-bottom: 28px; }
+    h3 { font-size: 1.05rem; font-weight: 700; margin: 26px 0 10px; color: var(--fg); }
+    p { color: var(--fg-dim); }
+    p + p { margin-top: 14px; }
+    .tbd { color: #8a7fa0; font-style: normal; }
+
+    .spec-text { color: var(--fg-dim); line-height: 2; }
+
+    .themes { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin-top: 8px; }
+    .theme { background: var(--bg-card); border: 1px solid var(--line); border-radius: 10px; padding: 20px 22px; }
+    .theme h3 { margin: 0 0 6px; color: var(--accent-bright); font-size: 1rem; }
+    .theme p { font-size: 0.92rem; }
+
+    .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .stat { text-align: center; background: var(--bg-card); border: 1px solid var(--line); border-radius: 10px; padding: 24px 16px; }
+    .stat-num { font-size: 2.2rem; font-weight: 800; color: var(--fg); line-height: 1.2; }
+    .stat-label { font-size: 0.85rem; font-weight: 700; color: var(--accent-bright); margin-top: 4px; letter-spacing: 0.06em; }
+    .stat p { font-size: 0.85rem; margin-top: 6px; }
+
+    .quotes { display: grid; gap: 14px; }
+    .quote { border-left: 3px solid var(--accent); padding: 4px 0 4px 18px; }
+    .quote q { color: var(--fg); font-weight: 600; quotes: "「" "」"; }
+    .quote cite { display: block; font-style: normal; font-size: 0.82rem; color: var(--fg-dim); margin-top: 4px; }
+
+    .notice { background: var(--bg-card); border: 1px dashed var(--line); border-radius: 10px; padding: 20px 22px; }
+
+    /* ---------- Footer ---------- */
+    footer { padding: 44px 0 60px; }
+    .foot-org { font-size: 1.1rem; font-weight: 800; letter-spacing: 0.05em; }
+    .foot-links { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 18px; }
+    .foot-links a { color: var(--fg-dim); text-decoration: none; font-size: 0.9rem; }
+    .foot-links a:hover { color: var(--fg); }
+    .copyright { margin-top: 26px; font-size: 0.78rem; color: #6a6080; }
+
+    @media (max-width: 760px) {
+      .hero-img { aspect-ratio: 4 / 3; }
+      .hero-text { position: static; padding: 24px 0 32px; background: var(--bg); }
+      .themes, .stats { grid-template-columns: 1fr; }
+      section { padding: 44px 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="/"><strong>未来社会フォーラム</strong>Future Society Forum</a>
+      <a class="back-link" href="/">← トップページ</a>
+    </div>
+  </header>
+
+  <!-- ===== Hero ===== -->
+  <div class="hero">
+    <img class="hero-img" src="key-visual.jpg" alt="UNBROKEN キービジュアル">
+    <div class="hero-text">
+      <div class="wrap">
+        <span class="eyebrow">DOCUMENTARY FILM</span>
+        <h1>標的にされても、<br>折れることはない。</h1>
+        <p class="lead">ドキュメンタリー映画『UNBROKEN』</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== Intro ===== -->
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-label">About the Film</div>
+      <h2>作品紹介</h2>
+
+      <!-- TODO: 作品基本情報が届いたら差し替え -->
+      <p class="spec-text">
+        作品タイトル：UNBROKEN（邦題：<span class="tbd">未定</span>）<br>
+        ジャンル：ドキュメンタリー<br>
+        制作年：<span class="tbd">未定</span><br>
+        上映時間：<span class="tbd">未定</span><br>
+        監督／制作国：<span class="tbd">未定</span><br>
+        字幕：日本語
+      </p>
+
+      <h3>概要</h3>
+      <p>本作は、神韻芸術団（Shen Yun）に対して行われてきた脅迫・威圧・偽情報キャンペーンの実態に迫り、それでも決して屈しなかった演者たちの姿を描く、力強いドキュメンタリーです。</p>
+      <p>報道の裏側に踏み込み、ひとつの文化公演を潰そうとする国境を越えたキャンペーンの真相と、今なお世界に美と希望と真実を届け続ける芸術家たちの物語を明らかにします。</p>
+      <p>何百万人もの人がその舞台を観てきました。しかし、その裏にある物語を知る人はほとんどいません。</p>
+    </div>
+  </section>
+
+  <!-- ===== Themes ===== -->
+  <section id="themes">
+    <div class="wrap">
+      <div class="sec-label">Themes</div>
+      <h2>本作が描くもの</h2>
+      <div class="themes">
+        <div class="theme">
+          <h3>強要と威圧</h3>
+          <p>監視、ブラックリスト、脅迫――世界規模で行われるキャンペーンの内側。</p>
+        </div>
+        <div class="theme">
+          <h3>メディア・マシン</h3>
+          <p>人々を黙らせ、欺くために仕組まれた組織的なプロパガンダを暴く。</p>
+        </div>
+        <div class="theme">
+          <h3>攻撃される芸術</h3>
+          <p>なぜひとつの文化公演が標的となったのか。そして芸術家たちはいかに立ち向かったのか。</p>
+        </div>
+        <div class="theme">
+          <h3>不屈の精神と勇気</h3>
+          <p>決して屈することを拒んだ演者たちの、驚くべき物語。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Numbers ===== -->
+  <section id="numbers">
+    <div class="wrap">
+      <div class="sec-label">Facts</div>
+      <h2>数字で見る</h2>
+      <div class="stats">
+        <div class="stat">
+          <div class="stat-num">20+</div>
+          <div class="stat-label">影響を受けた国</div>
+          <p>広範囲に及ぶ、世界規模のキャンペーン。</p>
+        </div>
+        <div class="stat">
+          <div class="stat-num">100+</div>
+          <div class="stat-label">威圧の手口</div>
+          <p>脅迫や監視から、ビザ拒否、強要まで。</p>
+        </div>
+        <div class="stat">
+          <div class="stat-num">ONE</div>
+          <div class="stat-label">折れない精神</div>
+          <p>沈黙を拒み、芸術を届け続ける芸術家たち。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Reviews ===== -->
+  <section id="reviews">
+    <div class="wrap">
+      <div class="sec-label">Reviews</div>
+      <h2>寄せられた声</h2>
+      <div class="quotes">
+        <div class="quote"><q>心をつかまれ、感情を揺さぶられる。</q><cite>― The Hollywood Times</cite></div>
+        <div class="quote"><q>洞察に満ちている。青春物語であり、政治スリラーでもある。</q><cite>― Film Threat</cite></div>
+        <div class="quote"><q>私がこれまで観た中で、最も重要なドキュメンタリーのひとつ。</q><cite>― ナオミ・ウルフ博士（米国の作家・ジャーナリスト）</cite></div>
+        <div class="quote"><q>ただただ深く心を動かされた。</q><cite>― クリスティン・テイタム（米国プロフェッショナル・ジャーナリスト協会 元会長）</cite></div>
+        <div class="quote"><q>目を開かされた。</q><cite>― トーマス・M・コープランド（ニューヨーク在住の俳優・パフォーマー）</cite></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Screening (TBD) ===== -->
+  <section id="screening">
+    <div class="wrap">
+      <div class="sec-label">Screening</div>
+      <h2>上映会情報</h2>
+      <div class="notice">
+        <p>上映会の日程・会場は決まり次第、このページでお知らせいたします。</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="foot-org">未来社会フォーラム</div>
+      <div class="foot-links">
+        <a href="/">トップページ</a>
+        <a href="https://x.com/FutureSocForum" target="_blank" rel="noopener">X（Twitter） ↗</a>
+      </div>
+      <div class="copyright">© 未来社会フォーラム</div>
+    </div>
+  </footer>
+
+</body>
+</html>
