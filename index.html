@@ -176,9 +176,9 @@
     /* ---------- Work info ---------- */
     .spec-text { color: var(--fg-dim); line-height: 2; margin-top: 16px; }
     .story p { color: var(--fg-dim); }
-    .feedback-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
-    .feedback-card { background: var(--bg-card); border: 1px solid var(--line); border-radius: 10px; padding: 20px; color: var(--fg-dim); }
-    .feedback-meta { display: block; margin-top: 12px; color: var(--fg); font-size: 0.82rem; font-style: normal; }
+    .feedback-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); grid-auto-rows: 1fr; gap: 14px; }
+    .feedback-card { display: flex; flex-direction: column; margin: 0; background: var(--bg-card); border: 1px solid var(--line); border-radius: 10px; padding: 20px; color: var(--fg-dim); }
+    .feedback-meta { display: block; margin-top: auto; padding-top: 12px; color: var(--fg); font-size: 0.82rem; font-style: normal; }
     .trailers { display: grid; grid-template-columns: minmax(0, 560px); justify-content: center; gap: 18px; margin-top: 16px; }
     .trailer {
       border: 1px solid var(--line); border-radius: 10px; overflow: hidden;
@@ -285,20 +285,20 @@
           <span class="btn btn-sm btn-disabled" aria-disabled="true">受付終了</span>
         </div>
         <div class="sched-card is-ended">
-          <div class="sched-date">10/25（日）<small>15:00 開演</small></div>
+          <div class="sched-date">10/25（日）<small>15:00 開演・終了</small></div>
           <div class="sched-detail">
-            <span class="venue">シネマハウス大塚（終了）</span><br>
+            <span class="venue">シネマハウス大塚</span><br>
             定員56名（上映時間 2時間20分）
           </div>
-          <span class="btn btn-sm btn-disabled" aria-disabled="true">予約</span>
+          <span class="btn btn-sm btn-disabled" aria-disabled="true">受付終了</span>
         </div>
         <div class="sched-card is-ended">
-          <div class="sched-date">10/31（土）<small>14:00 開演</small></div>
+          <div class="sched-date">10/31（土）<small>14:00 開演・終了</small></div>
           <div class="sched-detail">
-            <span class="venue">彩の国さいたま芸術劇場 映像ホール（終了）</span><br>
+            <span class="venue">彩の国さいたま芸術劇場 映像ホール</span><br>
             定員150名（上映時間 2時間20分）
           </div>
-          <span class="btn btn-sm btn-disabled" aria-disabled="true">予約</span>
+          <span class="btn btn-sm btn-disabled" aria-disabled="true">受付終了</span>
         </div>
       </div>
 
