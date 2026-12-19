@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>超限戦（The Unrestricted War）上映会 ｜ 未来社会フォーラム</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230a0a0b'/><text x='32' y='45' font-family='Hiragino Kaku Gothic ProN, Hiragino Sans, Noto Sans JP, sans-serif' font-size='36' font-weight='800' fill='%23e53935' text-anchor='middle'>未</text></svg>">
+  <meta name="description" content="未来社会フォーラム主催・映画『超限戦（The Unrestricted War）』上映会。上映スケジュール、作品紹介、チケット情報。">
+  <meta property="og:title" content="映画『超限戦』上映会 ｜ 未来社会フォーラム">
+  <meta property="og:description" content="コロナ禍を背景に、科学・権力・情報統制を描く社会派ドラマ。上映スケジュールとチケット情報。">
+  <meta property="og:type" content="website">
+  <style>
+    :root {
+      --bg: #0a0a0b;
+      --bg-soft: #141417;
+      --bg-card: #17171b;
+      --line: #2a2a30;
+      --fg: #f2f2f4;
+      --fg-dim: #a7a7b0;
+      --accent: #b71c1c;
+      --accent-bright: #e53935;
+      --max: 1000px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+    body {
+      background: var(--bg);
+      color: var(--fg);
+      font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP", "Yu Gothic", Meiryo, system-ui, sans-serif;
+      line-height: 1.8;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; }
+
+    .wrap { width: 100%; max-width: var(--max); margin: 0 auto; padding: 0 20px; }
+
+    /* ---------- Top bar ---------- */
+    .topbar {
+      position: sticky; top: 0; z-index: 50;
+      background: rgba(10,10,11,0.82);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+    .topbar-inner {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 12px; min-height: 60px;
+    }
+    .brand { font-size: 0.82rem; letter-spacing: 0.14em; color: var(--fg-dim); font-weight: 600; }
+    .brand strong { color: var(--fg); display: block; letter-spacing: 0.05em; }
+    .btn {
+      display: inline-block; text-decoration: none; text-align: center;
+      background: var(--accent); color: #fff; font-weight: 700;
+      padding: 12px 22px; border-radius: 6px; font-size: 0.95rem;
+      border: 1px solid var(--accent-bright);
+      transition: background .15s ease, transform .1s ease;
+      white-space: nowrap;
+    }
+    .btn:hover { background: var(--accent-bright); }
+    .btn:active { transform: translateY(1px); }
+    .btn-sm { padding: 9px 16px; font-size: 0.85rem; }
+
+    /* ---------- 他作品へのお知らせ（1行） ---------- */
+    .notice-bar { background: #1a1030; border-bottom: 1px solid #2e2047; }
+    .notice-bar a {
+      display: block; text-align: center; text-decoration: none;
+      padding: 8px 20px; font-size: 0.85rem; color: #d7c8f5;
+    }
+    .notice-bar a:hover { color: #fff; }
+    .notice-bar strong { color: #b388ff; }
+
+    /* ---------- Hero ---------- */
+    .hero {
+      border-bottom: 1px solid var(--line);
+      background:
+        radial-gradient(1000px 500px at 80% -10%, rgba(183,28,28,0.22), transparent 60%),
+        linear-gradient(180deg, #0d0d0f, var(--bg));
+    }
+    .hero-grid {
+      display: grid; grid-template-columns: 1fr 300px; gap: 40px;
+      align-items: center; padding: 60px 0 64px;
+    }
+    .eyebrow {
+      display: inline-block; font-size: 1.05rem; letter-spacing: 0.12em;
+      color: var(--accent-bright); font-weight: 700; margin-bottom: 18px;
+    }
+    .hero h1 {
+      font-size: clamp(2.1rem, 7vw, 3.6rem); line-height: 1.15;
+      letter-spacing: 0.02em; font-weight: 800;
+    }
+    .hero h1 .en { display: block; font-size: 0.42em; letter-spacing: 0.18em; color: var(--fg-dim); font-weight: 600; margin-top: 10px; }
+    .social-links { margin-top: 32px; display: flex; gap: 24px; flex-wrap: wrap; }
+    .social-item {
+      display: flex; flex-direction: column; align-items: center; gap: 8px;
+      text-decoration: none; color: var(--fg-dim); font-size: 0.74rem; text-align: center;
+      line-height: 1.4;
+    }
+    .social-icon {
+      display: flex; align-items: center; justify-content: center;
+      width: 46px; height: 46px; border-radius: 12px;
+      transition: filter .15s ease, transform .1s ease;
+    }
+    .social-icon svg { width: 22px; height: 22px; fill: #fff; }
+    .social-icon.icon-facebook { background: #1877f2; }
+    .social-icon.icon-x { background: #000; border: 1px solid #3a3a3a; }
+    .social-item:hover { color: var(--fg); }
+    .social-item:hover .social-icon { filter: brightness(1.15); }
+    .social-item:active .social-icon { transform: translateY(1px); }
+    .poster-img { aspect-ratio: 2 / 3; object-fit: cover; border: 1px solid var(--line); border-radius: 8px; }
+
+    /* ---------- Sections ---------- */
+    section { padding: 56px 0; border-bottom: 1px solid var(--line); }
+    .sec-label {
+      font-size: 0.72rem; letter-spacing: 0.24em; color: var(--accent-bright);
+      font-weight: 700; text-transform: uppercase; margin-bottom: 10px;
+    }
+    h2 { font-size: clamp(1.5rem, 4vw, 2rem); font-weight: 800; letter-spacing: 0.03em; margin-bottom: 28px; }
+    h3 { font-size: 1.05rem; font-weight: 700; margin: 26px 0 10px; color: var(--fg); }
+    p { color: var(--fg-dim); }
+    p + p { margin-top: 14px; }
+
+    /* ---------- Schedule ---------- */
+    .schedule { display: grid; gap: 14px; }
+    /* スケジュール枠：日付・会場が決まったら下記カードの内容を書き換えてください */
+    .sched-card {
+      display: grid; grid-template-columns: 130px 1fr auto; gap: 20px;
+      align-items: center;
+      background: var(--bg-card); border: 1px solid var(--line);
+      border-radius: 10px; padding: 20px 22px;
+    }
+    .sched-date { font-size: 1.15rem; font-weight: 800; color: var(--fg); letter-spacing: 0.02em; }
+    .sched-date small { display: block; font-size: 0.72rem; color: var(--fg-dim); font-weight: 600; letter-spacing: 0.1em; margin-top: 2px; }
+    .sched-detail { color: var(--fg-dim); font-size: 0.95rem; }
+    .sched-detail .venue { color: var(--fg); font-weight: 600; }
+    .sched-note { color: var(--fg-dim); font-size: 0.9rem; margin-top: 8px; }
+    .sched-card.is-ended .sched-date,
+    .sched-card.is-ended .sched-date small,
+    .sched-card.is-ended .sched-detail,
+    .sched-card.is-ended .sched-detail .venue { color: #77777f; }
+    .btn-disabled {
+      background: #353539; color: #85858c; border-color: #45454b;
+      cursor: not-allowed;
+    }
+    .btn-disabled:hover { background: #353539; }
+
+    .price-table-wrap {
+      margin-top: 20px; background: var(--bg-card); border: 1px solid var(--line);
+      border-radius: 10px; overflow: hidden;
+    }
+    .price-table { width: 100%; border-collapse: collapse; }
+    .price-table th, .price-table td { padding: 14px 18px; text-align: left; font-size: 0.92rem; }
+    .price-table thead th {
+      color: var(--fg-dim); font-size: 0.72rem; letter-spacing: 0.1em; font-weight: 700;
+      border-bottom: 1px solid var(--line); text-transform: uppercase;
+    }
+    .price-table tbody th {
+      color: var(--fg); font-weight: 700; white-space: nowrap;
+    }
+    .price-table tbody tr:not(:last-child) td,
+    .price-table tbody tr:not(:last-child) th { border-bottom: 1px solid var(--line); }
+    .price-table td { color: var(--fg-dim); }
+    .price-table td.amount { color: var(--fg); font-weight: 700; text-align: right; }
+    .price-table th.amount-head { text-align: right; }
+    .price-table th.amount-head, .price-table td.amount { white-space: nowrap; }
+    .double-strikethrough {
+      text-decoration-line: line-through;
+      text-decoration-style: double;
+      text-decoration-thickness: 1.5px;
+    }
+    .price-note { color: var(--fg-dim); font-size: 0.82rem; margin-top: 10px; }
+    .ticket-notice { color: var(--fg-dim); font-size: 0.82rem; margin-top: 10px; }
+    .ticket-notice ul { margin: 8px 0 0 1.2em; }
+    .ticket-notice li { margin-top: 4px; }
+
+    /* ---------- Work info ---------- */
+    .spec-text { color: var(--fg-dim); line-height: 2; margin-top: 16px; }
+    .story p { color: var(--fg-dim); }
+    .feedback-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); grid-auto-rows: 1fr; gap: 14px; }
+    .feedback-card { display: flex; flex-direction: column; margin: 0; background: var(--bg-card); border: 1px solid var(--line); border-radius: 10px; padding: 20px; color: var(--fg-dim); }
+    .feedback-meta { display: block; margin-top: auto; padding-top: 12px; color: var(--fg); font-size: 0.82rem; font-style: normal; }
+    .trailers { display: grid; grid-template-columns: minmax(0, 560px); justify-content: center; gap: 18px; margin-top: 16px; }
+    .trailer {
+      border: 1px solid var(--line); border-radius: 10px; overflow: hidden;
+      background: #000;
+    }
+    .trailer-frame { position: relative; aspect-ratio: 16 / 9; }
+    .trailer-frame iframe {
+      position: absolute; inset: 0; width: 100%; height: 100%; border: 0;
+    }
+    .trailer-cap {
+      padding: 10px 14px; font-size: 0.82rem; color: var(--fg-dim);
+      letter-spacing: 0.06em; border-top: 1px solid var(--line); background: var(--bg-card);
+    }
+
+    /* ---------- Footer ---------- */
+    footer { padding: 44px 0 60px; }
+    .foot-org { font-size: 1.1rem; font-weight: 800; letter-spacing: 0.05em; }
+    .foot-desc { margin-top: 12px; color: var(--fg-dim); font-size: 0.9rem; line-height: 1.9; }
+    .foot-links { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 18px; }
+    .foot-links a { color: var(--fg-dim); text-decoration: none; font-size: 0.9rem; border-bottom: 1px solid transparent; }
+    .foot-links a:hover { color: var(--fg); border-bottom-color: var(--accent); }
+    .copyright { margin-top: 26px; font-size: 0.78rem; color: #5f5f68; }
+
+    /* ---------- Responsive / mobile ---------- */
+    @media (max-width: 760px) {
+      .hero-grid { grid-template-columns: 1fr; gap: 28px; padding: 40px 0 44px; }
+      .poster-img { max-width: 240px; margin: 0 auto; }
+      .sched-card { grid-template-columns: 1fr; gap: 8px; padding: 18px; }
+      .sched-card .btn { justify-self: start; margin-top: 6px; }
+      .price-table th, .price-table td { padding: 12px; font-size: 0.85rem; }
+      .trailers { grid-template-columns: 1fr; gap: 14px; }
+      section { padding: 44px 0; }
+    }
+    @media (max-width: 400px) {
+      .wrap { padding: 0 16px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== Top bar ===== -->
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <div class="brand"><strong>未来社会フォーラム</strong>Future Society Forum</div>
+    </div>
+  </header>
+
+  <!-- ===== UNBROKEN へのリンク（1行） ===== -->
+  <div class="notice-bar">
+    <a href="/unbroken/">映画『アンブロークン』神韻舞台裏の物語｜中国現政権に恐れず向き合う芸術家たち →</a>
+  </div>
+
+  <!-- ===== Hero ===== -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">あのパンデミックの前、何があったのか</span>
+        <h1>超限戦上映会<span class="en">The Unrestricted War</span></h1>
+        <div class="social-links">
+          <a class="social-item" href="https://fb.me/e/7MRnsgZrJ" target="_blank" rel="noopener">
+            <span class="social-icon icon-facebook">
+              <svg viewBox="0 0 320 512" aria-hidden="true"><path d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z"/></svg>
+            </span>
+            <span class="social-label">（さいたま会場）</span>
+          </a>
+          <a class="social-item" href="https://fb.me/e/2dEr6ot26g" target="_blank" rel="noopener">
+            <span class="social-icon icon-facebook">
+              <svg viewBox="0 0 320 512" aria-hidden="true"><path d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z"/></svg>
+            </span>
+            <span class="social-label">（広島会場）</span>
+          </a>
+          <a class="social-item" href="https://x.com/FutureSocForum" target="_blank" rel="noopener">
+            <span class="social-icon icon-x">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </span>
+            <span class="social-label">（Twitter）</span>
+          </a>
+        </div>
+      </div>
+      <img class="poster-img" src="../poster-v4.jpg" alt="超限戦 ポスター">
+    </div>
+  </div>
+
+  <!-- ===== Schedule ===== -->
+  <section id="schedule">
+    <div class="wrap">
+      <div class="sec-label">Schedule</div>
+      <h2>上映スケジュール</h2>
+
+      <div class="schedule">
+        <div class="sched-card">
+          <div class="sched-date">2027/6/26（土）<small>板橋会場</small></div>
+          <div class="sched-detail">
+            <span class="venue">板橋区立文化会館 小ホール</span><br>
+            東京都板橋区大山東町51-1・2F<br>
+            主催者入館：午前8:45 ／ 開場：午前9:15 ／ 上映開始：午前9:30<br>
+            東武東上線「大山」駅北口より徒歩約3分<br>
+            都営三田線「板橋区役所前」駅A3出口より徒歩約7分
+          </div>
+        </div>
+        <div class="sched-card is-ended">
+          <div class="sched-date">12/12（土）<small>14:00 開演・終了</small></div>
+          <div class="sched-detail">
+            <span class="venue">さいたま（二回目）</span><br>
+            プラザノース 多目的ルーム
+          </div>
+          <span class="btn btn-sm btn-disabled" aria-disabled="true">受付終了</span>
+        </div>
+        <div class="sched-card is-ended">
+          <div class="sched-date">12/13（日）<small>10:30・14:00・17:30（3回）開演・終了</small></div>
+          <div class="sched-detail">
+            <span class="venue">広島・本通fシアター（チケット価額は右のボタンをクリックしてご確認ください）</span>
+          </div>
+          <span class="btn btn-sm btn-disabled" aria-disabled="true">受付終了</span>
+        </div>
+        <div class="sched-card is-ended">
+          <div class="sched-date">10/25（日）<small>15:00 開演・終了</small></div>
+          <div class="sched-detail">
+            <span class="venue">シネマハウス大塚</span><br>
+            定員56名（上映時間 2時間20分）
+          </div>
+          <span class="btn btn-sm btn-disabled" aria-disabled="true">受付終了</span>
+        </div>
+        <div class="sched-card is-ended">
+          <div class="sched-date">10/31（土）<small>14:00 開演・終了</small></div>
+          <div class="sched-detail">
+            <span class="venue">彩の国さいたま芸術劇場 映像ホール</span><br>
+            定員150名（上映時間 2時間20分）
+          </div>
+          <span class="btn btn-sm btn-disabled" aria-disabled="true">受付終了</span>
+        </div>
+      </div>
+
+      <div class="price-table-wrap">
+        <table class="price-table">
+          <thead>
+            <tr>
+              <th scope="col">区分</th>
+              <th scope="col" class="amount-head">一般</th>
+              <th scope="col" class="amount-head">高校生以下</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">前売券</th>
+              <td class="amount">さいたま：¥1,200</td>
+              <td class="amount">¥800</td>
+            </tr>
+            <tr>
+              <th scope="row" class="double-strikethrough">当日券</th>
+              <td class="amount double-strikethrough">さいたま：¥1,500</td>
+              <td class="amount double-strikethrough">¥1,000</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="ticket-notice">
+        <p>チケットは予約券と当日券の2種類をご用意しておりましたが、昨今の相次ぐ情報漏洩を踏まえ、購入方法と料金を以下のとおり変更いたします。</p>
+        <ul>
+          <li>オンライン決済は行わず、公演当日に会場で現金にてお支払いいただきます。</li>
+          <li>当日券の料金設定を廃止し、すべてのお客様に予約券と同じ料金を適用いたします。</li>
+          <li>ご来場予定人数を把握するため、事前にフォームへのご入力にご協力いただけますと幸いです。入力は任意ですので、事前のお申し込みがなくてもご購入いただけます。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Work info ===== -->
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-label">About the Film</div>
+      <h2>作品紹介</h2>
+
+      <p class="spec-text">
+        作品タイトル：超限戦（The Unrestricted War）<br>
+        制作年：2025年<br>
+        上映時間：2時間20分<br>
+        監督／制作国：Yan MA（カナダ）<br>
+        ジャンル：社会派ドラマ／緊張感のあるストーリー作品<br>
+        字幕：日本語
+      </p>
+
+      <div class="story">
+        <h3>あらすじ</h3>
+        <p>映画『超限戦』（The Unrestricted War）は、新型コロナウイルスのパンデミックという現代的な出来事を背景に、科学、権力、情報統制、そして個人の倫理といったテーマを描いた長編劇映画です。カナダ在住の監督 Yan MA が手がけた本作は、実際の出来事に着想を得ており、社会性とエンターテインメント性を兼ね備えた作品として構成されています。</p>
+        <p>物語は、カナダ人ウイルス学者ジムが、中国との研究協力の最中に突如拘束され、北京で監禁されるところから始まります。同時期、武漢（中国）から謎のウイルスが拡散し、やがて世界的なパンデミックへと発展します。ジムは、自身の拘束が単なる偶発的な事件ではなく、国家レベルの隠された思惑と結びついていることに気づき、脱出と真相究明に挑みます。</p>
+        <p>本作は、観客を引き込む緊張感あふれる展開の中で、社会の一員としての倫理観と外部からの圧力との葛藤を鋭く描き出し、現代社会における「情報」と「権力」のあり方に静かな問いを投げかけます。実際の出来事を想起させる設定により、観る者の関心を強く喚起するとともに高い没入感をもたらし、鑑賞後の対話やさらなる考察を促す作品となっています。</p>
+
+        <h3>予告編</h3>
+        <div class="trailers">
+          <div class="trailer">
+            <div class="trailer-frame">
+              <iframe src="https://www.youtube-nocookie.com/embed/AHmAQBG9gP4?rel=0" title="超限戦 プレビュー映像" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </div>
+            <div class="trailer-cap">超限戦 予告編</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Audience feedback ===== -->
+  <section id="feedback">
+    <div class="wrap">
+      <div class="sec-label">Audience Feedback</div>
+      <h2>ご鑑賞後のご感想</h2>
+      <p style="margin-bottom:20px;">上映後アンケートに寄せられた感想をご紹介します（個人情報を除き、内容を要約しています）。</p>
+      <div class="feedback-list">
+        <blockquote class="feedback-card">「中共の全体主義の脅威を強く感じた。より多くの人に観てもらい、その実情を伝えてほしい。」<cite class="feedback-meta">60代・男性・埼玉県</cite></blockquote>
+        <blockquote class="feedback-card">「全体主義の恐ろしさを感じさせる映画だった。」<cite class="feedback-meta">70代以上・男性・埼玉県</cite></blockquote>
+        <blockquote class="feedback-card">「世界平和を望んでいます。」<cite class="feedback-meta">50代・女性・埼玉県</cite></blockquote>
+        <blockquote class="feedback-card">「とてもおもしろかった。」<cite class="feedback-meta">60代・女性・埼玉県</cite></blockquote>
+        <blockquote class="feedback-card">「良い映画でした。」<cite class="feedback-meta">60代・女性・埼玉県</cite></blockquote>
+        <blockquote class="feedback-card">「予想よりかなり楽しめた。とても面白く、ハラハラドキドキした。」<cite class="feedback-meta">50代・男性・埼玉県</cite></blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer>
+    <div class="wrap">
+      <div class="foot-org">未来社会フォーラム</div>
+      <p style="margin-top:8px;">映画『超限戦（The Unrestricted War）』上映会 主催</p>
+      <p class="foot-desc">未来社会フォーラムは、世界の人権問題、とりわけ中国で続く人権侵害に焦点を当て、未来の社会に必要な価値を考える市民団体です。海外の映画・ドキュメンタリーの上映、本の出版、映画人や弁護士など専門家の招聘を通じて、国際的な人権課題を日本社会へ伝える活動を行っています。現在、NPO法人取得に向けた準備を進めています。</p>
+      <div class="foot-links">
+        <a href="https://www.unrestrictedwarmovie.com/" target="_blank" rel="noopener">映画公式サイト（英語） ↗</a>
+      </div>
+      <div class="copyright">© 未来社会フォーラム</div>
+    </div>
+  </footer>
+
+</body>
+</html>
