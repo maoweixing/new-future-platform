@@ -46,7 +46,13 @@
 
     /* ---------- Hero ---------- */
     .hero { position: relative; border-bottom: 1px solid var(--line); background: #2a1260; }
-    .hero-img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: center 35%; }
+    .hero-img {
+      width: 100%;
+      height: clamp(560px, 56vw, 720px);
+      object-fit: contain;
+      object-position: center;
+      background: #2a1260;
+    }
     .hero-text {
       position: absolute; left: 0; right: 0; bottom: 0;
       padding: 80px 0 36px;
@@ -70,6 +76,64 @@
 
     .spec-text { color: var(--fg-dim); line-height: 2; }
 
+    .film-spec {
+      display: grid;
+      grid-template-columns: minmax(0, 1.25fr) minmax(280px, 0.75fr);
+      gap: 14px;
+      margin: 8px 0 30px;
+    }
+    .film-title-card, .film-details {
+      background: var(--bg-card);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+    }
+    .film-title-card { padding: 24px; }
+    .film-title-card p { line-height: 1.65; }
+    .film-title-card .title-ja {
+      color: var(--fg);
+      font-size: clamp(1.35rem, 3vw, 1.85rem);
+      font-weight: 800;
+      line-height: 1.35;
+    }
+    .film-title-card .title-sub {
+      margin-top: 10px;
+      color: var(--fg-dim);
+      font-size: 0.95rem;
+    }
+    .film-title-card .title-en {
+      margin-top: 14px;
+      color: var(--accent-bright);
+      font-size: 0.82rem;
+      line-height: 1.6;
+    }
+    .film-details {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      align-content: start;
+      overflow: hidden;
+    }
+    .film-detail {
+      min-width: 0;
+      padding: 14px 16px;
+      border-bottom: 1px solid var(--line);
+    }
+    .film-detail:nth-child(odd) { border-right: 1px solid var(--line); }
+    .film-detail-wide { grid-column: 1 / -1; border-right: 0; }
+    .film-detail dt {
+      color: var(--accent-bright);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      margin-bottom: 2px;
+    }
+    .film-detail dd {
+      color: var(--fg);
+      font-size: 0.92rem;
+      font-weight: 700;
+      line-height: 1.5;
+      overflow-wrap: anywhere;
+    }
+
     .themes { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin-top: 8px; }
     .theme { background: var(--bg-card); border: 1px solid var(--line); border-radius: 10px; padding: 20px 22px; }
     .theme h3 { margin: 0 0 6px; color: var(--accent-bright); font-size: 1rem; }
@@ -80,6 +144,7 @@
     .stat-num { font-size: 2.2rem; font-weight: 800; color: var(--fg); line-height: 1.2; }
     .stat-label { font-size: 0.85rem; font-weight: 700; color: var(--accent-bright); margin-top: 4px; letter-spacing: 0.06em; }
     .stat p { font-size: 0.85rem; margin-top: 6px; }
+    .stat .stat-detail-large { font-size: 0.98rem; }
 
     .quotes { display: grid; gap: 14px; }
     .quote { border-left: 3px solid var(--accent); padding: 4px 0 4px 18px; }
@@ -97,9 +162,17 @@
     .copyright { margin-top: 26px; font-size: 0.78rem; color: #6a6080; }
 
     @media (max-width: 760px) {
-      .hero-img { aspect-ratio: 4 / 3; }
+      .hero-img { height: auto; aspect-ratio: 1302 / 2048; object-fit: contain; object-position: center; }
       .hero-text { position: static; padding: 24px 0 32px; background: var(--bg); }
+      .film-spec { grid-template-columns: 1fr; }
+      .film-title-card { padding: 20px; }
+      .film-title-card .title-ja { font-size: 1.4rem; }
+      .film-details { grid-template-columns: 1fr; }
+      .film-detail { padding: 13px 16px; }
+      .film-detail:nth-child(odd) { border-right: 0; }
+      .film-detail-wide { grid-column: auto; }
       .themes, .stats { grid-template-columns: 1fr; }
+      .stat .stat-detail-large { font-size: 0.95rem; }
       section { padding: 44px 0; }
     }
   </style>
@@ -115,13 +188,13 @@
 
   <!-- ===== Hero ===== -->
   <div class="hero">
-    <img class="hero-img" src="key-visual.jpg" alt="アンブロークン 神韻舞台裏の物語 中国現政権に恐れず向き合う芸術家たち キービジュアル">
+    <img class="hero-img" src="background-image.jpg" alt="アンブロークン 神韻舞台裏の物語 キービジュアル">
     <div class="hero-text">
       <div class="wrap">
         <span class="eyebrow">DOCUMENTARY FILM</span>
         <h1>標的にされても、<br>折れることはない。</h1>
         <p class="lead">ドキュメンタリー映画『アンブロークン』<br>神韻舞台裏の物語<br>中国現政権に恐れず向き合う芸術家たち</p>
-        <a class="reserve-btn" href="https://docs.google.com/forms/d/e/1FAIpQLScLMsQNUId0MqEIO12Z5HBl-kgTTuOaOJm2D6LMRTXMfoupww/viewform" target="_blank" rel="noopener">無料上映を予約する →</a>
+        <a class="reserve-btn" href="https://docs.google.com/forms/d/e/1FAIpQLScLMsQNUId0MqEIO12Z5HBl-kgTTuOaOJm2D6LMRTXMfoupww/viewform" target="_blank" rel="noopener">お申し込み →</a>
         <span class="reserve-note">2027年1月9日（土）・参加費無料</span>
       </div>
     </div>
@@ -133,23 +206,25 @@
       <div class="sec-label">About the Film</div>
       <h2>作品紹介</h2>
 
-      <p class="spec-text">
-        作品タイトル：アンブロークン<br>
-        神韻舞台裏の物語<br>
-        中国現政権に恐れず向き合う芸術家たち<br>
-        （英語名：Unbroken : The Untold Story of Shen Yun）<br>
-        ジャンル：ドキュメンタリー<br>
-        制作年：2026年<br>
-        上映時間：80分<br>
-        監督／制作国：新唐人テレビ<br>
-        字幕：日本語
-      </p>
+      <div class="film-spec">
+        <div class="film-title-card">
+          <p class="title-ja">アンブロークン（不屈の精神・神韻舞台裏の物語）</p>
+          <p class="title-en">英語名：Unbroken : The Untold Story of Shen Yun</p>
+        </div>
+        <dl class="film-details">
+          <div class="film-detail"><dt>ジャンル</dt><dd>ドキュメンタリー</dd></div>
+          <div class="film-detail"><dt>制作年</dt><dd>2026年</dd></div>
+          <div class="film-detail"><dt>上映時間</dt><dd>80分</dd></div>
+          <div class="film-detail"><dt>字幕</dt><dd>日本語</dd></div>
+          <div class="film-detail film-detail-wide"><dt>監督／制作国</dt><dd>新唐人テレビ</dd></div>
+        </dl>
+      </div>
 
-      <h3>何百万人もの人たちが神韻を観ている。しかし、その物語の真実を知る人は少ない</h3>
-      <p>ぜひご覧ください。ニュースの見出しの裏側にあるものを。</p>
-      <p>ある米国企業を叩き潰すために行われた国際的な組織工作の驚くべき実態を</p>
-      <p>そして、 沈黙の強制に立ち向かう素晴らしいアーティストたちを</p>
-      <p>決して屈しない彼らの姿を</p>
+      <h3>これまで世界で1,100万人が鑑賞した神韻。<br>しかし、神韻が今置かれている状況を知る人は、決して多くありません。</h3>
+      <p>ニュースの見出しの裏側では、いったい何が起きているのでしょうか。</p>
+      <p>なぜ、一つの芸術公演が、世界各地で組織的な妨害工作の標的となっているのでしょうか。<br>中国の伝統文化を世界に紹介する神韻を、なぜ中国政府は潰そうとするのでしょうか。</p>
+      <p>その背後にあるものとは・・・</p>
+      <p>決して権力に屈することなく、信念を貫き、困難に立ち向かうアーティストたち。<br>その姿をぜひご覧いただき、彼らの歩みを応援していただきたい。</p>
     </div>
   </section>
 
@@ -160,20 +235,20 @@
       <h2>本作が描くもの</h2>
       <div class="themes">
         <div class="theme">
-          <h3>強要と威圧</h3>
-          <p>監視、ブラックリスト、脅迫――世界規模で行われるキャンペーンの内側。</p>
+          <h3>中国政府による海外滲透の全貌</h3>
+          <p>監視、ブラックリスト、脅迫――世界規模で行われるキャンペーン。</p>
         </div>
         <div class="theme">
-          <h3>メディア・マシン</h3>
-          <p>人々を黙らせ、欺くために仕組まれた組織的なプロパガンダを暴く。</p>
+          <h3>海外メディアを使っての事実歪曲</h3>
+          <p>人々を黙らせ、欺くために仕組まれた組織的なプロパガンダの実態。</p>
         </div>
         <div class="theme">
-          <h3>攻撃される芸術</h3>
-          <p>なぜひとつの文化公演が標的となったのか。そして芸術家たちはいかに立ち向かったのか。</p>
+          <h3>神韻に対する攻撃</h3>
+          <p>なぜひとつの文化公演が標的となったのか。神韻が伝えている価値観。</p>
         </div>
         <div class="theme">
           <h3>不屈の精神と勇気</h3>
-          <p>決して屈することを拒んだ演者たちの、驚くべき物語。</p>
+          <p>決して屈することを拒んだ演者たち。強い精神を背後で支えるもの。</p>
         </div>
       </div>
     </div>
@@ -188,17 +263,17 @@
         <div class="stat">
           <div class="stat-num">6人以上</div>
           <div class="stat-label">スパイ行為により米国で有罪判決を受けた中共工作員</div>
-          <p>中共工作員は、米政府高官への贈賄、監視、威嚇を行っていた。</p>
-        </div>
-        <div class="stat">
-          <div class="stat-num">40カ国以上</div>
-          <div class="stat-label">影響を受けた国々</div>
-          <p>世界規模の妨害工作により影響を受けた国々。</p>
+          <p class="stat-detail-large">中共工作員は、米政府高官への贈賄、監視、威嚇を行っている。</p>
         </div>
         <div class="stat">
           <div class="stat-num">150件以上</div>
           <div class="stat-label">悪質な妨害行為</div>
           <p>脅迫や監視、強要などの悪質な妨害行為。</p>
+        </div>
+        <div class="stat">
+          <div class="stat-num">40カ国以上</div>
+          <div class="stat-label">影響を受けた国々</div>
+          <p>世界規模の妨害工作により影響を受けた国々。</p>
         </div>
         <div class="stat">
           <div class="stat-num">1つだけ</div>
@@ -220,6 +295,20 @@
         <div class="quote"><q>ただただ、心の底から感動した。</q><cite>― クリスティーン・テイタム氏（全米プロフェッショナル・ジャーナリスト協会元会長）</cite></div>
         <div class="quote"><q>これまでに私が観たものの中で、最も重要なドキュメンタリーの一つだ。</q><cite>― ナオミ・ウルフ博士（米作家・ジャーナリスト）</cite></div>
         <div class="quote"><q>洞察に富んでいる。成長を描く青春物語でもあり、 政治スリラーでもある。</q><cite>― フィルム・スレット（米映画情報メディア）</cite></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Audience Feedback ===== -->
+  <section id="feedback">
+    <div class="wrap">
+      <div class="sec-label">Audience Feedback</div>
+      <h2>ご鑑賞後のご感想</h2>
+      <div class="quotes">
+        <div class="quote"><q>目から鱗が落ちるようだった。</q><cite>― トーマス・M・コープランド氏（ニューヨーク市を拠点とする俳優・パフォーマー）</cite></div>
+        <div class="quote"><q>心が鷲掴みにされ、感情を強く揺さぶられた。</q><cite>― ハリウッド・タイムズ（米エンターテインメント・メディア）</cite></div>
+        <div class="quote"><q>ただただ、心の底から感動した。</q><cite>― クリスティーン・テイタム氏（全米プロフェッショナル・ジャーナリスト協会元会長）</cite></div>
+        <div class="quote"><q>洞察に富んでいる。成長を描く青春物語でもあり、政治スリラーでもある。</q><cite>― フィルム・スレット（米映画情報メディア）</cite></div>
       </div>
     </div>
   </section>

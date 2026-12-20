@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>映画『アンブロークン』さいたま上映会 ｜ 未来社会フォーラム</title>
+  <title>映画上映会 ｜ 未来社会フォーラム</title>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%2314082b'/><text x='32' y='45' font-family='Hiragino Kaku Gothic ProN, Hiragino Sans, Noto Sans JP, sans-serif' font-size='36' font-weight='800' fill='%23b388ff' text-anchor='middle'>未</text></svg>">
-  <meta name="description" content="映画『アンブロークン 神韻舞台裏の物語 中国現政権に恐れず向き合う芸術家たち』さいたま上映会。2027年1月9日（土）、RaiBoC Hallで開催。入場18:30、開演19:00、参加費無料。">
+  <meta name="description" content="未来社会フォーラム主催。『アンブロークン』と『超限戦』の作品紹介、上映日程、作品ページへの案内。">
   <meta property="og:title" content="映画『アンブロークン』さいたま上映会 ｜ 未来社会フォーラム">
   <meta property="og:description" content="2027年1月9日（土）、RaiBoC Hallで開催。入場18:30、開演19:00、参加費無料。予約受付中。">
   <meta property="og:type" content="website">
@@ -88,6 +88,28 @@
 
     .notice { background: var(--bg-card); border: 1px dashed var(--line); border-radius: 10px; padding: 20px 22px; }
 
+    .organization-intro {
+      background: var(--bg-card);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 28px 32px;
+    }
+    .organization-intro h2 {
+      margin-bottom: 14px;
+      line-height: 1.45;
+    }
+    .organization-intro .organization-subtitle {
+      color: var(--accent-bright);
+      font-size: clamp(1rem, 2.5vw, 1.2rem);
+      font-weight: 800;
+      line-height: 1.55;
+      margin-bottom: 18px;
+    }
+    .organization-intro p {
+      max-width: 860px;
+      line-height: 2;
+    }
+
     /* ---------- Footer ---------- */
     footer { padding: 44px 0 60px; }
     .foot-org { font-size: 1.1rem; font-weight: 800; letter-spacing: 0.05em; }
@@ -96,10 +118,26 @@
     .foot-links a:hover { color: var(--fg); }
     .copyright { margin-top: 26px; font-size: 0.78rem; color: #6a6080; }
 
+    .film-index { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+    .film-card { display: grid; grid-template-columns: 150px 1fr; gap: 22px; align-items: center; background: var(--bg-card); border: 1px solid var(--line); border-radius: 8px; padding: 18px; text-decoration: none; transition: border-color .15s ease, transform .15s ease; }
+    .film-card:hover { border-color: var(--accent-bright); transform: translateY(-2px); }
+    .film-card img { width: 150px; aspect-ratio: 2 / 3; object-fit: cover; border-radius: 4px; }
+    .film-card h3 { margin: 0 0 8px; color: var(--fg); }
+    .film-card p { font-size: 0.9rem; }
+    .film-link { display: inline-block; margin-top: 14px; color: var(--accent-bright); font-weight: 800; }
+    .schedule-list { display: grid; gap: 12px; }
+    .schedule-row { display: grid; grid-template-columns: 180px 1fr; gap: 20px; background: var(--bg-card); border: 1px solid var(--line); border-radius: 8px; padding: 18px 20px; }
+    .schedule-row strong { color: var(--fg); }
+
     @media (max-width: 760px) {
       .hero-img { aspect-ratio: 4 / 3; }
       .hero-text { position: static; padding: 24px 0 32px; background: var(--bg); }
       .themes, .stats { grid-template-columns: 1fr; }
+      .film-index { grid-template-columns: 1fr; }
+      .film-card { grid-template-columns: 110px 1fr; }
+      .film-card img { width: 110px; }
+      .schedule-row { grid-template-columns: 1fr; gap: 6px; }
+      .organization-intro { padding: 22px 20px; }
       section { padding: 44px 0; }
     }
   </style>
@@ -109,140 +147,72 @@
   <header class="topbar">
     <div class="wrap topbar-inner">
       <a class="brand" href="/"><strong>未来社会フォーラム</strong>Future Society Forum</a>
-      <a class="back-link" href="/unrestricted-war/">超限戦上映会 →</a>
     </div>
   </header>
 
-  <!-- ===== Hero ===== -->
-  <div class="hero">
-    <img class="hero-img" src="key-visual.jpg" alt="アンブロークン 神韻舞台裏の物語 中国現政権に恐れず向き合う芸術家たち キービジュアル">
-    <div class="hero-text">
-      <div class="wrap">
-        <span class="eyebrow">DOCUMENTARY FILM</span>
-        <h1>標的にされても、<br>折れることはない。</h1>
-        <p class="lead">ドキュメンタリー映画『アンブロークン』<br>神韻舞台裏の物語<br>中国現政権に恐れず向き合う芸術家たち</p>
-        <a class="reserve-btn" href="https://docs.google.com/forms/d/e/1FAIpQLScLMsQNUId0MqEIO12Z5HBl-kgTTuOaOJm2D6LMRTXMfoupww/viewform" target="_blank" rel="noopener">無料上映を予約する →</a>
-        <span class="reserve-note">2027年1月9日（土）・参加費無料</span>
-      </div>
-    </div>
-  </div>
-
-  <!-- ===== Intro ===== -->
-  <section id="about">
+  <!-- ===== Film Index ===== -->
+  <section id="films">
     <div class="wrap">
-      <div class="sec-label">About the Film</div>
-      <h2>作品紹介</h2>
-
-      <p class="spec-text">
-        作品タイトル：アンブロークン<br>
-        神韻舞台裏の物語<br>
-        中国現政権に恐れず向き合う芸術家たち<br>
-        （英語名：Unbroken : The Untold Story of Shen Yun）<br>
-        ジャンル：ドキュメンタリー<br>
-        制作年：2026年<br>
-        上映時間：80分<br>
-        監督／制作国：新唐人テレビ<br>
-        字幕：日本語
-      </p>
-
-      <h3>何百万人もの人たちが神韻を観ている。しかし、その物語の真実を知る人は少ない</h3>
-      <p>ぜひご覧ください。ニュースの見出しの裏側にあるものを。</p>
-      <p>ある米国企業を叩き潰すために行われた国際的な組織工作の驚くべき実態を</p>
-      <p>そして、 沈黙の強制に立ち向かう素晴らしいアーティストたちを</p>
-      <p>決して屈しない彼らの姿を</p>
+      <h2>上映作品</h2>
+      <div class="film-index">
+        <a class="film-card" href="/unbroken/">
+          <img src="unbroken/key-visual.jpg" alt="アンブロークン キービジュアル">
+          <div>
+            <h3>アンブロークン</h3>
+            <p>神韻舞台裏の物語。標的にされながらも、沈黙の強制に屈しない芸術家たちの記録。</p>
+            <span class="film-link">作品ページを見る →</span>
+          </div>
+        </a>
+        <a class="film-card" href="/unrestricted-war/">
+          <img src="unrestricted-war/xiaotu.jpg" alt="超限戦 ポスター">
+          <div>
+            <h3>超限戦</h3>
+            <p>The Unrestricted War。パンデミックの裏側に潜む科学、権力、情報統制を描く社会派ドラマ。</p>
+            <span class="film-link">作品ページを見る →</span>
+          </div>
+        </a>
+      </div>
     </div>
   </section>
 
-  <!-- ===== Themes ===== -->
-  <section id="themes">
+  <!-- ===== Schedule ===== -->
+  <section id="schedule">
     <div class="wrap">
-      <div class="sec-label">Themes</div>
-      <h2>本作が描くもの</h2>
-      <div class="themes">
-        <div class="theme">
-          <h3>強要と威圧</h3>
-          <p>監視、ブラックリスト、脅迫――世界規模で行われるキャンペーンの内側。</p>
+      <div class="sec-label">Schedule</div>
+      <h2>上映スケジュール</h2>
+      <div class="schedule-list">
+        <div class="schedule-row">
+          <strong>アンブロークン</strong>
+          <div>2027年1月9日（土）／RaiBoC Hall（市民会館おおみや）集会室9</div>
         </div>
-        <div class="theme">
-          <h3>メディア・マシン</h3>
-          <p>人々を黙らせ、欺くために仕組まれた組織的なプロパガンダを暴く。</p>
-        </div>
-        <div class="theme">
-          <h3>攻撃される芸術</h3>
-          <p>なぜひとつの文化公演が標的となったのか。そして芸術家たちはいかに立ち向かったのか。</p>
-        </div>
-        <div class="theme">
-          <h3>不屈の精神と勇気</h3>
-          <p>決して屈することを拒んだ演者たちの、驚くべき物語。</p>
+        <div class="schedule-row">
+          <strong>超限戦</strong>
+          <div>上映スケジュールは作品ページをご確認ください</div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ===== Numbers ===== -->
-  <section id="numbers">
+  <!-- ===== Audience Feedback ===== -->
+  <section id="feedback">
     <div class="wrap">
-      <div class="sec-label">Facts</div>
-      <h2>数字で見る</h2>
-      <div class="stats">
-        <div class="stat">
-          <div class="stat-num">6人以上</div>
-          <div class="stat-label">スパイ行為により米国で有罪判決を受けた中共工作員</div>
-          <p>中共工作員は、米政府高官への贈賄、監視、威嚇を行っていた。</p>
-        </div>
-        <div class="stat">
-          <div class="stat-num">40カ国以上</div>
-          <div class="stat-label">影響を受けた国々</div>
-          <p>世界規模の妨害工作により影響を受けた国々。</p>
-        </div>
-        <div class="stat">
-          <div class="stat-num">150件以上</div>
-          <div class="stat-label">悪質な妨害行為</div>
-          <p>脅迫や監視、強要などの悪質な妨害行為。</p>
-        </div>
-        <div class="stat">
-          <div class="stat-num">1つだけ</div>
-          <div class="stat-label">たった一つだけあるのは不屈の精神</div>
-          <p>沈黙の強制に屈せず、自らの芸術により表現し続けるアーティストたちの精神。</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== Reviews ===== -->
-  <section id="reviews">
-    <div class="wrap">
-      <div class="sec-label">Reviews</div>
-      <h2>寄せられた声</h2>
+      <div class="sec-label">Audience Feedback</div>
+      <h2>ご鑑賞後のご感想</h2>
       <div class="quotes">
-        <div class="quote"><q>目から鱗が落ちるようだった。</q><cite>― トーマス・M・コープランド氏（ニューヨーク市を拠点とする俳優・パフォーマー）</cite></div>
-        <div class="quote"><q>心が鷲掴みにされ、感情を強く揺さぶられた。</q><cite>― ハリウッド・タイムズ（米エンターテインメント・メディア）</cite></div>
-        <div class="quote"><q>ただただ、心の底から感動した。</q><cite>― クリスティーン・テイタム氏（全米プロフェッショナル・ジャーナリスト協会元会長）</cite></div>
-        <div class="quote"><q>これまでに私が観たものの中で、最も重要なドキュメンタリーの一つだ。</q><cite>― ナオミ・ウルフ博士（米作家・ジャーナリスト）</cite></div>
-        <div class="quote"><q>洞察に富んでいる。成長を描く青春物語でもあり、 政治スリラーでもある。</q><cite>― フィルム・スレット（米映画情報メディア）</cite></div>
+        <div class="quote"><q>中共の全体主義の脅威を強く感じた。</q><cite>― 60代・男性・埼玉県（超限戦）</cite></div>
+        <div class="quote"><q>世界平和を望んでいます。</q><cite>― 50代・女性・埼玉県（超限戦）</cite></div>
+        <div class="quote"><q>予想よりかなり楽しめた。</q><cite>― 50代・男性・埼玉県（超限戦）</cite></div>
       </div>
     </div>
   </section>
 
-  <!-- ===== Screening (TBD) ===== -->
-  <section id="screening">
+  <!-- ===== Organization ===== -->
+  <section id="organization">
     <div class="wrap">
-      <div class="sec-label">Screening</div>
-      <h2>上映会情報</h2>
-      <div class="notice">
-        <p class="spec-text">
-          開催日：2027年1月9日（土）<br>
-          入場：18:30 ／ 開演：19:00<br>
-          会場：RaiBoC Hall（市民会館おおみや）集会室9（6階）<br>
-          住所：埼玉県さいたま市大宮区大門町2-118 大宮門街 6階<br>
-          アクセス：JR線・ニューシャトル・東武線 大宮駅東口より徒歩3分<br>
-          定員：先着順（定員に達し次第受付終了）<br>
-          参加費：無料
-        </p>
-        <p><a href="https://docs.google.com/forms/d/e/1FAIpQLScLMsQNUId0MqEIO12Z5HBl-kgTTuOaOJm2D6LMRTXMfoupww/viewform" target="_blank" rel="noopener">予約フォームはこちら</a></p>
-        <p>お問い合わせ：<a href="mailto:truewisdom2023@gmail.com">truewisdom2023@gmail.com</a><br>
-          電話：<a href="tel:08056165444">080-5616-5444</a>
-        </p>
+      <div class="organization-intro">
+        <div class="sec-label">Future Society Forum</div>
+        <h2>未来社会フォーラム</h2>
+        <p>未来社会フォーラムは、世界の人権問題、とりわけ中国で続く人権侵害に焦点を当て、未来の社会に必要な価値を考える市民団体です。海外の映画・ドキュメンタリーの上映、本の出版、映画人や弁護士など専門家の招聘を通じて、国際的な人権課題を日本社会へ伝える活動を行っています。現在、NPO法人取得に向けた準備を進めています。</p>
       </div>
     </div>
   </section>
