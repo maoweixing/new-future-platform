@@ -61,9 +61,11 @@
     .eyebrow { display: inline-block; font-size: 0.85rem; letter-spacing: 0.2em; color: var(--accent-bright); font-weight: 700; margin-bottom: 8px; }
     .hero h1 { font-size: clamp(1.6rem, 5vw, 2.8rem); line-height: 1.3; font-weight: 800; letter-spacing: 0.03em; }
     .hero .lead { margin-top: 10px; color: var(--fg); font-size: clamp(0.95rem, 2.4vw, 1.1rem); }
-    .reserve-btn { display: inline-block; margin-top: 20px; padding: 13px 30px; border-radius: 999px; background: var(--accent-bright); color: #fff; font-size: 1.05rem; font-weight: 800; text-decoration: none; box-shadow: 0 5px 22px rgba(179,136,255,0.42); transition: transform .15s ease, filter .15s ease; }
+    .reserve-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 20px; }
+    .reserve-btn { display: inline-block; padding: 13px 30px; border-radius: 999px; background: var(--accent-bright); color: #fff; font-size: 1.05rem; font-weight: 800; text-decoration: none; box-shadow: 0 5px 22px rgba(179,136,255,0.42); transition: transform .15s ease, filter .15s ease; }
     .reserve-btn:hover { filter: brightness(1.12); transform: translateY(-2px); }
-    .reserve-note { display: inline-block; margin-left: 12px; color: #fff; font-size: 0.88rem; font-weight: 600; }
+    .reserve-btn-secondary { background: transparent; border: 1px solid var(--accent-bright); box-shadow: none; }
+    .reserve-note { display: inline-block; color: #fff; font-size: 0.88rem; font-weight: 600; }
 
     /* ---------- Sections ---------- */
     section { padding: 56px 0; border-bottom: 1px solid var(--line); }
@@ -194,7 +196,10 @@
         <span class="eyebrow">DOCUMENTARY FILM</span>
         <h1>標的にされても、<br>折れることはない。</h1>
         <p class="lead">ドキュメンタリー映画『アンブロークン』<br>神韻舞台裏の物語<br>中国現政権に恐れず向き合う芸術家たち</p>
-        <a class="reserve-btn" href="https://docs.google.com/forms/d/e/1FAIpQLScLMsQNUId0MqEIO12Z5HBl-kgTTuOaOJm2D6LMRTXMfoupww/viewform" target="_blank" rel="noopener">お申し込み →</a>
+        <div class="reserve-actions">
+          <a class="reserve-btn" href="https://docs.google.com/forms/d/e/1FAIpQLScj-S_0v6vo72q-VrleBFp3xCUp8-eR6SKQJmRsR8suzyCLPw/viewform" target="_blank" rel="noopener">東京会場に申し込む →</a>
+          <a class="reserve-btn reserve-btn-secondary" href="https://docs.google.com/forms/d/e/1FAIpQLScLMsQNUId0MqEIO12Z5HBl-kgTTuOaOJm2D6LMRTXMfoupww/viewform" target="_blank" rel="noopener">埼玉会場に申し込む →</a>
+        </div>
         <span class="reserve-note">埼玉：2027年1月9日（土）・東京：2027年1月17日（日）</span>
       </div>
     </div>
