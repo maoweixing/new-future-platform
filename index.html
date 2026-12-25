@@ -131,9 +131,9 @@
     .film-card p { font-size: 0.9rem; }
     .film-link { display: inline-block; margin-top: 14px; color: var(--accent-bright); font-weight: 800; }
     .schedule-list { display: grid; gap: 12px; }
-    .schedule-row { display: grid; grid-template-columns: 180px 1fr; gap: 20px; background: var(--bg-card); border: 1px solid var(--line); border-radius: 8px; padding: 18px 20px; }
+    .schedule-row { display: grid; grid-template-columns: 180px 1fr; gap: 20px; background: var(--bg-card); border: 1px solid var(--line); border-radius: 8px; padding: 18px 20px; color: var(--fg-dim); text-decoration: none; transition: border-color .15s ease, transform .15s ease; }
+    .schedule-row:hover { border-color: var(--accent-bright); transform: translateY(-2px); }
     .schedule-row strong { color: var(--fg); }
-    .schedule-row a { color: var(--accent-bright); font-weight: 800; text-decoration: none; }
 
     @media (max-width: 760px) {
       .hero-img { aspect-ratio: 4 / 3; }
@@ -187,18 +187,18 @@
       <div class="sec-label">Schedule</div>
       <h2>上映スケジュール</h2>
       <div class="schedule-list">
-        <div class="schedule-row">
+        <a class="schedule-row" href="/unbroken/">
           <strong>アンブロークン（埼玉会場）</strong>
           <div>2027年1月9日（土）／RaiBoC Hall（市民会館おおみや）集会室9（6階）</div>
-        </div>
-        <div class="schedule-row">
+        </a>
+        <a class="schedule-row" href="/unbroken/">
           <strong>アンブロークン（東京会場）</strong>
           <div>2027年1月17日（日）／北とぴあ ドームホール（6階）／入場13:30・開演14:00</div>
-        </div>
-        <div class="schedule-row">
+        </a>
+        <a class="schedule-row" href="/unrestricted-war/">
           <strong>超限戦</strong>
-          <div>2027年6月26日（土）／板橋区立文化会館 小ホール／開場9:15・開演9:30／<a href="/unrestricted-war/">作品ページを見る →</a></div>
-        </div>
+          <div>2027年6月26日（土）／板橋区立文化会館 小ホール／開場9:15・開演9:30</div>
+        </a>
       </div>
     </div>
   </section>
