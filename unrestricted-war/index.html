@@ -13,6 +13,7 @@
   <meta property="og:title" content="映画『超限戦』上映会 ｜ 未来社会フォーラム">
   <meta property="og:description" content="コロナ禍を背景に、科学・権力・情報統制を描く社会派ドラマ。上映スケジュールとチケット情報。">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="https://mirai-shakai.org/chaoxianzhan-v2.jpg">
   <style>
     :root {
       --bg: #0a0a0b;
@@ -68,42 +69,34 @@
 
     /* ---------- Hero ---------- */
     .hero {
+      position: relative;
       border-bottom: 1px solid var(--line);
-      background:
-        radial-gradient(1000px 500px at 80% -10%, rgba(183,28,28,0.22), transparent 60%),
-        linear-gradient(180deg, #0d0d0f, var(--bg));
+      background: #0a0a0b;
     }
-    .hero-grid {
-      display: grid; grid-template-columns: 1fr 300px; gap: 40px;
-      align-items: center; padding: 60px 0 64px;
+    .hero-img {
+      width: 100%; height: clamp(480px, 56vw, 720px);
+      object-fit: cover; object-position: center;
+    }
+    .hero-text {
+      position: absolute; inset: auto 0 0;
+      padding: 80px 0 36px;
+      background: linear-gradient(180deg, transparent, rgba(10,10,11,0.96));
     }
     .eyebrow {
-      display: inline-block; font-size: 1.05rem; letter-spacing: 0.12em;
-      color: var(--accent-bright); font-weight: 700; margin-bottom: 18px;
+      display: inline-block; font-size: 1rem; letter-spacing: 0.12em;
+      color: var(--accent-bright); font-weight: 700; margin-bottom: 10px;
     }
     .hero h1 {
-      font-size: clamp(2.1rem, 7vw, 3.6rem); line-height: 1.15;
+      font-size: clamp(2rem, 6vw, 3.6rem); line-height: 1.15;
       letter-spacing: 0.02em; font-weight: 800;
     }
     .hero h1 .en { display: block; font-size: 0.42em; letter-spacing: 0.18em; color: var(--fg-dim); font-weight: 600; margin-top: 10px; }
-    .social-links { margin-top: 32px; display: flex; gap: 24px; flex-wrap: wrap; }
-    .social-item {
-      display: flex; flex-direction: column; align-items: center; gap: 8px;
-      text-decoration: none; color: var(--fg-dim); font-size: 0.74rem; text-align: center;
-      line-height: 1.4;
-    }
-    .social-icon {
-      display: flex; align-items: center; justify-content: center;
-      width: 46px; height: 46px; border-radius: 12px;
-      transition: filter .15s ease, transform .1s ease;
-    }
-    .social-icon svg { width: 22px; height: 22px; fill: #fff; }
-    .social-icon.icon-facebook { background: #1877f2; }
-    .social-icon.icon-x { background: #000; border: 1px solid #3a3a3a; }
+    .hero .lead { max-width: 760px; margin-top: 12px; color: var(--fg); font-size: clamp(0.95rem, 2.2vw, 1.1rem); }
+    .hero-cta { margin-top: 20px; }
+    .hero-cta .btn { padding: 13px 28px; font-size: 1rem; border-radius: 999px; box-shadow: 0 5px 22px rgba(183,28,28,0.35); }
+    .social-links { margin-top: 14px; }
+    .social-item { color: var(--fg-dim); font-size: 0.85rem; text-decoration: none; }
     .social-item:hover { color: var(--fg); }
-    .social-item:hover .social-icon { filter: brightness(1.15); }
-    .social-item:active .social-icon { transform: translateY(1px); }
-    .poster-img { aspect-ratio: 2 / 3; object-fit: cover; border: 1px solid var(--line); border-radius: 8px; }
 
     /* ---------- Sections ---------- */
     section { padding: 56px 0; border-bottom: 1px solid var(--line); }
@@ -200,8 +193,10 @@
 
     /* ---------- Responsive / mobile ---------- */
     @media (max-width: 760px) {
-      .hero-grid { grid-template-columns: 1fr; gap: 28px; padding: 40px 0 44px; }
-      .poster-img { max-width: 240px; margin: 0 auto; }
+      .hero-img { height: auto; aspect-ratio: 5 / 3; object-fit: cover; }
+      .hero-text { position: static; padding: 24px 0 32px; background: var(--bg); }
+      .hero h1 .en { letter-spacing: 0.12em; }
+      .hero-cta .btn { white-space: normal; }
       .sched-card { grid-template-columns: 1fr; gap: 8px; padding: 18px; }
       .sched-card .btn { justify-self: start; margin-top: 6px; }
       .price-table th, .price-table td { padding: 12px; font-size: 0.85rem; }
@@ -224,21 +219,17 @@
 
   <!-- ===== Hero ===== -->
   <div class="hero">
-    <div class="wrap hero-grid">
-      <div>
+    <img class="hero-img" src="/chaoxianzhan-v2.jpg" alt="映画『超限戦』キービジュアル">
+    <div class="hero-text">
+      <div class="wrap">
         <span class="eyebrow">あのパンデミックの前、何があったのか</span>
         <h1>超限戦上映会<span class="en">The Unrestricted War</span></h1>
+        <p class="lead">パンデミックを背景に、科学・権力・情報統制と個人の倫理を描く社会派ドラマ。</p>
+        <div class="hero-cta"><a class="btn" href="#schedule">上映スケジュール・チケット情報を見る →</a></div>
         <div class="social-links">
-          <a class="social-item" href="https://www.facebook.com/profile.php?id=61593835719456" target="_blank" rel="noopener">
-            <span class="social-icon icon-facebook">
-              <svg viewBox="0 0 320 512" aria-hidden="true"><path d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z"/></svg>
-            </span>
-            <span class="social-label">Facebook</span>
-          </a>
-
+          <a class="social-item" href="https://www.facebook.com/profile.php?id=61593835719456" target="_blank" rel="noopener">Facebook ↗</a>
         </div>
       </div>
-      <img class="poster-img" src="../poster-v4.jpg" alt="超限戦 ポスター">
     </div>
   </div>
 
